@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0" />
+  <title>Rent Limousine – White Hummer Tours</title>
+
+  <!-- ===== GOOGLE TAG MANAGER ===== -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MJ57SZVP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- ===== FIN GOOGLE TAG MANAGER ===== -->
+
+  <!-- ===== PRECARGA DE RECURSOS CRÍTICOS ===== -->
+  <link rel="preconnect" href="https://i.ibb.co" crossorigin />
+  <link rel="dns-prefetch" href="https://i.ibb.co" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Preload de las 2 imágenes clave -->
+  <link rel="preload" as="image" href="https://i.ibb.co/sdvSLryz/1781904109413.png" fetchpriority="high" />
+  <link rel="preload" as="image" href="https://i.ibb.co/v4KsHm0g/1781974770829.png" fetchpriority="high" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+      background: #ffffff;
+      color: #222222;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 40px;
+      min-height: 100vh;
+      position: relative;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    #fireworks-canvas {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      z-index: 1000;
+      pointer-events: none;
+      background: transparent;
+    }
+    #fireworks-canvas canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    .content-wrapper {
+      position: relative;
+      z-index: 1;
+      background: #ffffff;
+      min-height: 100vh;
+      padding-bottom: 20px;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* ===== BANNER URGENCIA (sin parpadeo) ===== */
+    .urgency-banner {
+      background: linear-gradient(90deg, #FF385C, #FF7A00);
+      color: #fff;
+      text-align: center;
+      padding: 10px 20px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.3px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    /* ===== PLAYSTORE BANNER ===== */
+    .playstore-banner {
+      background: #ffffff;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      border-bottom: 3px solid #34a853;
+    }
+    .playstore-banner .play-icon {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #f5f5f5;
+      padding: 8px 18px;
+      border-radius: 12px;
+    }
+    .playstore-banner .play-icon svg { width: 36px; height: 36px; }
+    .playstore-banner .play-icon .play-text { font-weight: 800; font-size: 1.1rem; color: #111; }
+    .playstore-banner .play-icon .play-text span { color: #34a853; }
+    .playstore-banner .play-btn {
+      background: #34a853;
+      color: #fff;
+      padding: 10px 32px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.3s, background 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 16px rgba(52, 168, 83, 0.3);
+    }
+    .playstore-banner .play-btn:hover { background: #2d8f47; transform: translateY(-2px); }
+    .playstore-banner .play-btn svg { width: 18px; height: 18px; fill: currentColor; }
+
+    /* ===== HEADER ===== */
+    .header {
+      padding: 16px 0;
+      border-bottom: 1px solid #ebebeb;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #ffffff;
+    }
+    .header .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 900;
+      font-size: 1.4rem;
+      letter-spacing: -0.5px;
+      color: #222;
+    }
+    .header .logo span { color: #FF385C; }
+    .header .logo svg { width: 32px; height: 32px; }
+    .header .nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #222;
+    }
+    .header .nav a {
+      padding: 6px 12px;
+      border-radius: 30px;
+      transition: background 0.15s;
+    }
+    .header .nav a:hover { background: #f7f7f7; }
+
+    .lang-selector {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid #ddd;
+      border-radius: 30px;
+      padding: 4px 12px;
+      cursor: pointer;
+      transition: box-shadow 0.2s;
+      background: #fff;
+      position: relative;
+    }
+    .lang-selector:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .lang-selector .flag { font-size: 1.2rem; line-height: 1; }
+    .lang-selector .arrow { font-size: 0.6rem; color: #717171; margin-left: 4px; }
+    .lang-dropdown {
+      display: none;
+      position: absolute;
+      top: 100%;
+      right: 0;
+      background: #fff;
+      border: 1px solid #ebebeb;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+      padding: 8px 0;
+      min-width: 160px;
+      z-index: 200;
+      margin-top: 8px;
+    }
+    .lang-dropdown.open { display: block; }
+    .lang-dropdown button {
+      background: none;
+      border: none;
+      padding: 8px 20px;
+      width: 100%;
+      text-align: left;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #222;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-dropdown button:hover { background: #f7f7f7; }
+    .lang-dropdown button .flag { font-size: 1.2rem; }
+
+    .header .profile-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid #ddd;
+      border-radius: 30px;
+      padding: 6px 12px 6px 8px;
+      cursor: pointer;
+      transition: box-shadow 0.2s;
+      background: #fff;
+    }
+    .header .profile-btn:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .header .profile-btn svg { width: 20px; height: 20px; }
+    .header .profile-btn .hamburger {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 2px;
+    }
+    .header .profile-btn .hamburger span {
+      display: block;
+      width: 14px;
+      height: 1.5px;
+      background: #222;
+      border-radius: 2px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      padding: 40px 0 32px;
+      animation: fadeUp 0.6s ease;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 40px;
+      position: relative;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-left {
+      flex: 1 1 420px;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-left h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      color: #222;
+      min-height: 3.2rem;
+      transition: opacity 0.5s ease;
+    }
+    .hero-left h1 .highlight { color: #FF385C; }
+    .hero-left .sub {
+      font-size: 1rem;
+      color: #6a6a6a;
+      margin-bottom: 16px;
+    }
+    .hero-left .sub strong { color: #222; }
+
+    .duration-selector {
+      display: flex;
+      gap: 12px;
+      margin: 16px 0 20px;
+      flex-wrap: wrap;
+    }
+    .duration-selector .dur-btn {
+      padding: 10px 24px;
+      border: 2px solid #ddd;
+      border-radius: 40px;
+      background: #fff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      font-family: inherit;
+      color: #222;
+    }
+    .duration-selector .dur-btn:hover { border-color: #222; }
+    .duration-selector .dur-btn.active {
+      border-color: #FF385C;
+      background: #FF385C;
+      color: #fff;
+    }
+    .duration-selector .dur-btn .price-tag {
+      font-weight: 400;
+      color: #717171;
+      font-size: 0.8rem;
+    }
+    .duration-selector .dur-btn.active .price-tag { color: rgba(255,255,255,0.7); }
+
+    .hero-form {
+      background: #f7f7f7;
+      border-radius: 20px;
+      padding: 24px 28px;
+      border: 1px solid #ebebeb;
+      margin-top: 12px;
+    }
+    .hero-form .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .hero-form .form-grid .full-width { grid-column: span 2; }
+    .hero-form label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #222;
+      margin-bottom: 2px;
+    }
+    .hero-form input,
+    .hero-form select,
+    .hero-form textarea {
+      width: 100%;
+      padding: 10px 14px;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+    }
+    .hero-form input:focus,
+    .hero-form select:focus,
+    .hero-form textarea:focus {
+      border-color: #FF385C;
+      outline: none;
+    }
+    .hero-form textarea { resize: vertical; min-height: 50px; }
+    .hero-form .field-help {
+      font-size: 0.75rem;
+      color: #717171;
+      margin-top: 4px;
+    }
+    .hero-form .btn-submit {
+      width: 100%;
+      padding: 16px;
+      background: #FF385C;
+      color: #fff;
+      border: none;
+      border-radius: 40px;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.2s;
+      font-family: inherit;
+      grid-column: span 2;
+      margin-top: 4px;
+      letter-spacing: 0.3px;
+    }
+    .hero-form .btn-submit:hover:not(:disabled) { background: #e31c4f; transform: translateY(-1px); }
+    .hero-form .btn-submit:disabled { opacity: 0.7; cursor: not-allowed; }
+    .hero-form .form-micro {
+      grid-column: span 2;
+      font-size: 0.75rem;
+      color: #717171;
+      text-align: center;
+      margin-top: 4px;
+    }
+
+    .hero-right {
+      flex: 1 1 340px;
+      display: flex;
+      justify-content: center;
+      position: relative;
+      min-height: 560px;
+    }
+    .phone-mockup {
+      width: 280px;
+      height: 560px;
+      background: #1a1a1a;
+      border-radius: 48px;
+      padding: 16px;
+      border: 3px solid #ddd;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 1;
+      flex-shrink: 0;
+    }
+    .phone-mockup .notch {
+      width: 120px;
+      height: 28px;
+      background: #000;
+      border-radius: 20px;
+      margin-bottom: 12px;
+      flex-shrink: 0;
+    }
+    .phone-mockup .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #fff;
+      position: relative;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.1);
+    }
+    .phone-screen .slide-container {
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+    .phone-screen .slide-container .slide {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      opacity: 0;
+      object-fit: cover;
+    }
+    .phone-screen .slide-container .slide.active { opacity: 1; }
+    .phone-screen .slide-container .slide img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+    }
+    .phone-screen .app-logo-overlay {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(10px);
+      padding: 10px 24px;
+      border-radius: 40px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: #222;
+      border: 1px solid rgba(0,0,0,0.06);
+      white-space: nowrap;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .phone-screen .app-logo-overlay span { color: #FF385C; }
+
+    /* ===== CÓMO FUNCIONA ===== */
+    .how-it-works {
+      padding: 56px 24px;
+      background: linear-gradient(180deg, #fff 0%, #fdf2f5 100%);
+      border-radius: 24px;
+      margin: 40px auto;
+      max-width: 1120px;
+    }
+    .hiw-banner { text-align: center; margin-bottom: 40px; }
+    .hiw-tag {
+      display: inline-block;
+      background: #FF385C;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 16px;
+      border-radius: 30px;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    .hiw-banner h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .hiw-banner h2 span { color: #FF385C; }
+    .hiw-banner p { color: #717171; font-size: 1rem; max-width: 540px; margin: 0 auto; }
+
+    .hiw-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .hiw-step {
+      background: #fff;
+      border: 1px solid #ebebeb;
+      border-radius: 20px;
+      padding: 32px 24px;
+      text-align: center;
+      position: relative;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .hiw-step:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(255,56,92,0.08); }
+    .hiw-number {
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 32px;
+      height: 32px;
+      background: #FF385C;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 12px rgba(255,56,92,0.4);
+    }
+    .hiw-icon { font-size: 2.4rem; margin: 8px 0 12px; }
+    .hiw-step h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+    .hiw-step p { font-size: 0.9rem; color: #717171; line-height: 1.5; }
+
+    .hiw-cta { text-align: center; }
+    .hiw-btn {
+      display: inline-block;
+      background: #FF385C;
+      color: #fff;
+      padding: 16px 40px;
+      border-radius: 40px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      box-shadow: 0 8px 24px rgba(255,56,92,0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .hiw-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(255,56,92,0.45); }
+
+    /* ===== PICKUP ===== */
+    .pickup-banner { margin: 60px auto; padding: 0 24px; max-width: 1120px; }
+    .pickup-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      align-items: stretch;
+      background: #1a1a1a;
+      border-radius: 24px;
+      overflow: hidden;
+      color: #fff;
+    }
+    .pickup-text { padding: 48px 40px; }
+    .pickup-tag {
+      display: inline-block;
+      background: rgba(255,56,92,0.15);
+      color: #FF385C;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 30px;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    .pickup-text h2 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+    .pickup-text h2 span { color: #FF385C; }
+    .pickup-text p { color: #b8b8b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px; }
+    .pickup-text p strong { color: #fff; }
+    .pickup-list { list-style: none; margin-bottom: 28px; }
+    .pickup-list li { font-size: 0.9rem; color: #ddd; padding: 6px 0; }
+    .pickup-btn {
+      display: inline-block;
+      background: #FF385C;
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .pickup-btn:hover { background: #e31c4f; transform: translateY(-2px); }
+    .pickup-image img { width: 100%; height: 100%; object-fit: cover; min-height: 100%; }
+
+    /* ===== GARANTÍAS ===== */
+    .trust-banner { margin: 40px auto; padding: 0 24px; max-width: 1120px; }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .trust-item {
+      background: #f7f7f7;
+      border-radius: 16px;
+      padding: 24px 20px;
+      text-align: center;
+      border: 1px solid #ebebeb;
+      transition: transform 0.2s;
+    }
+    .trust-item:hover { transform: translateY(-3px); }
+    .trust-icon { font-size: 1.8rem; margin-bottom: 8px; }
+    .trust-item h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 4px; }
+    .trust-item p { font-size: 0.8rem; color: #717171; line-height: 1.4; }
+
+    /* ===== SEARCH BAR ===== */
+    .search-bar-wrapper { margin: 16px 0 20px; }
+    .search-bar {
+      display: flex;
+      align-items: center;
+      background: #ffffff;
+      border: 1px solid #dddddd;
+      border-radius: 40px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+      transition: box-shadow 0.25s, border-color 0.25s;
+      flex-wrap: wrap;
+      padding: 6px 8px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .search-bar:focus-within { border-color: #222; box-shadow: 0 4px 28px rgba(0, 0, 0, 0.12); }
+    .search-bar .search-group {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 6px 14px;
+      border-right: 1px solid #ebebeb;
+      min-width: 0;
+    }
+    .search-bar .search-group:last-child { border-right: none; flex: 0 0 auto; }
+    .search-bar .search-group label {
+      font-size: 0.6rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #222;
+      display: block;
+      margin-bottom: 1px;
+    }
+    .search-bar .search-group input,
+    .search-bar .search-group select {
+      border: none;
+      background: transparent;
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: #222;
+      width: 100%;
+      outline: none;
+      font-family: inherit;
+      padding: 2px 0;
+    }
+    .search-bar .search-group input::placeholder { color: #717171; font-weight: 300; }
+    .search-bar .search-group select { cursor: pointer; appearance: none; -webkit-appearance: none; }
+    .search-bar .search-btn {
+      background: #FF385C;
+      border: none;
+      border-radius: 40px;
+      color: #fff;
+      padding: 10px 24px;
+      margin: 4px 6px 4px 0;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .search-bar .search-btn:hover { background: #e31c4f; }
+    .search-bar .search-btn svg { width: 16px; height: 16px; fill: currentColor; }
+
+    /* ===== GALLERY ===== */
+    .gallery {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 240px 240px;
+      gap: 10px;
+      border-radius: 16px;
+      overflow: hidden;
+      margin: 24px 0 32px;
+    }
+    .gallery-item {
+      overflow: hidden;
+      background: #f7f7f7;
+      position: relative;
+    }
+    .gallery-item img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.03); }
+    .gallery-main { grid-row: span 2; }
+    .gallery .badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #fff;
+      padding: 4px 14px;
+      border-radius: 30px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #222;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    /* ===== SPLIT ===== */
+    .split-layout {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 50px;
+      margin-bottom: 48px;
+      align-items: start;
+    }
+    .feature {
+      display: flex;
+      gap: 20px;
+      padding: 28px 0;
+      border-bottom: 1px solid #ebebeb;
+    }
+    .feature:first-child { padding-top: 0; }
+    .feature-icon { font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+    .feature h3 { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+    .feature p { font-size: 14px; color: #717171; line-height: 1.6; }
+
+    .amenities {
+      padding: 32px 0;
+      border-top: 1px solid #ebebeb;
+    }
+    .amenities h3 { font-size: 20px; font-weight: 700; margin-bottom: 16px; }
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .amenity {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: #222;
+    }
+
+    .widget {
+      position: sticky;
+      top: 100px;
+      border: 1px solid #ebebeb;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.04);
+      background: #ffffff;
+    }
+    .widget .price { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+    .widget .price span { font-size: 14px; font-weight: 400; color: #717171; }
+    .widget .rating { font-size: 14px; color: #717171; margin-bottom: 16px; }
+    .widget .rating .star { color: #FF385C; }
+    .widget .btn-reserve {
+      background: #FF385C;
+      color: #fff;
+      border: none;
+      width: 100%;
+      padding: 14px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .widget .btn-reserve:hover { background: #e31c4f; }
+    .widget .note {
+      font-size: 12px;
+      color: #717171;
+      text-align: center;
+      margin-top: 12px;
+    }
+    .widget .badge-sumup {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #E6F0FA;
+      color: #0066CC;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 12px;
+      border-radius: 12px;
+      margin-top: 16px;
+      border: 1px solid #B3D1F2;
+    }
+
+    /* ===== SHOWCASE ===== */
+    .showcase {
+      background: #f7f7f7;
+      padding: 60px 0;
+      border-top: 1px solid #ebebeb;
+      border-bottom: 1px solid #ebebeb;
+      margin-bottom: 40px;
+    }
+    .showcase h2 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    .showcase .sub {
+      font-size: 16px;
+      color: #717171;
+      margin-bottom: 40px;
+      max-width: 600px;
+    }
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .showcase-card {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #ebebeb;
+      transition: transform 0.3s ease;
+    }
+    .showcase-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.06); }
+    .showcase-card img { height: 180px; width: 100%; object-fit: cover; }
+    .showcase-card .body { padding: 20px 24px 24px; }
+    .showcase-card .body h4 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+    .showcase-card .body p { font-size: 14px; color: #717171; line-height: 1.6; }
+
+    /* ===== DESTINATIONS ===== */
+    .destinations { padding: 40px 0; }
+    .destinations h2 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    .destinations .sub { font-size: 16px; color: #717171; margin-bottom: 32px; }
+    .destinations-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .dest-card { cursor: pointer; }
+    .dest-card img {
+      height: 200px;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .dest-card h4 { font-size: 15px; font-weight: 700; }
+    .dest-card p { font-size: 13px; color: #717171; }
+
+    /* ===== RULES ===== */
+    .rules {
+      padding: 48px 0;
+      border-top: 1px solid #ebebeb;
+      background: #fafafa;
+    }
+    .rules h2 { font-size: 28px; font-weight: 800; margin-bottom: 32px; }
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+    .rules-col h4 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+    .rules-col ul { list-style: none; font-size: 14px; color: #484848; }
+    .rules-col ul li { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
+
+    /* ===== REVIEWS ===== */
+    .reviews {
+      padding: 48px 0;
+      border-top: 1px solid #ebebeb;
+    }
+    .reviews h2 { font-size: 28px; font-weight: 800; margin-bottom: 32px; }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .review-box { display: flex; flex-direction: column; gap: 10px; }
+    .review-profile { display: flex; align-items: center; gap: 14px; }
+    .review-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #222;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .review-info h5 { font-size: 14px; font-weight: 600; }
+    .review-info p { font-size: 12px; color: #717171; }
+    .review-text { font-size: 14px; color: #484848; line-height: 1.6; }
+
+    /* ===== FINAL CTA ===== */
+    .final-cta { margin: 60px auto 40px; padding: 0 24px; max-width: 1120px; }
+    .final-box {
+      background: linear-gradient(135deg, #FF385C, #FF7A00);
+      border-radius: 24px;
+      padding: 56px 32px;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 20px 60px rgba(255,56,92,0.3);
+    }
+    .final-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 30px;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    .final-box h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .final-box h2 span { color: #ffe066; }
+    .final-box p { font-size: 1rem; opacity: 0.95; max-width: 520px; margin: 0 auto 28px; }
+    .final-btn {
+      display: inline-block;
+      background: #fff;
+      color: #FF385C;
+      padding: 18px 44px;
+      border-radius: 40px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .final-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,0.25); }
+    .final-micro { font-size: 0.8rem; opacity: 0.9; margin-top: 16px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #f7f7f7;
+      border-top: 1px solid #ebebeb;
+      padding: 32px 20px 20px;
+      margin-top: 20px;
+    }
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 24px;
+    }
+    .footer-inner h4 {
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #222;
+      margin-bottom: 10px;
+    }
+    .footer-inner a {
+      display: block;
+      font-size: 0.8rem;
+      color: #717171;
+      padding: 4px 0;
+      transition: color 0.15s;
+    }
+    .footer-inner a:hover { color: #222; text-decoration: underline; }
+    .footer-bottom {
+      max-width: 1120px;
+      margin: 20px auto 0;
+      padding-top: 16px;
+      border-top: 1px solid #ebebeb;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.75rem;
+      color: #717171;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 992px) {
+      .split-layout { grid-template-columns: 1fr; gap: 30px; }
+      .widget { position: relative; top: 0; }
+      .showcase-grid, .destinations-grid, .rules-grid { grid-template-columns: 1fr 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .hero { flex-direction: column-reverse; padding: 20px 16px 40px; }
+      .hero-left h1 { font-size: 2.2rem; }
+      .hero-right { min-height: auto; }
+      .phone-mockup { width: 220px; height: 440px; padding: 12px; border-radius: 36px; }
+      .phone-mockup .notch { width: 90px; height: 22px; }
+      .phone-screen .app-logo-overlay { font-size: 1rem; padding: 6px 16px; bottom: 30px; }
+      .hero-form .form-grid { grid-template-columns: 1fr; }
+      .hero-form .form-grid .full-width { grid-column: span 1; }
+      .hero-form .btn-submit,
+      .hero-form .form-micro { grid-column: span 1; }
+      .hiw-grid { grid-template-columns: 1fr; }
+      .hiw-banner h2 { font-size: 1.5rem; }
+      .pickup-content { grid-template-columns: 1fr; }
+      .pickup-image { order: -1; }
+      .pickup-image img { min-height: 240px; }
+      .pickup-text { padding: 32px 24px; }
+      .pickup-text h2 { font-size: 1.5rem; }
+      .trust-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 180px 180px; }
+      .gallery-main { grid-column: span 2; grid-row: span 1; }
+      .amenities-grid { grid-template-columns: 1fr; }
+      .showcase-grid, .destinations-grid, .rules-grid { grid-template-columns: 1fr; }
+      .header .nav a:not(.lang-selector):not(.profile-btn) { display: none; }
+      .search-bar .search-group { border-right: none; padding: 6px 12px; flex: 1 1 100%; }
+      .search-bar .search-group:last-child { flex: 1 1 100%; padding-top: 4px; }
+      .search-bar .search-btn { width: 100%; justify-content: center; margin: 4px 0 0; }
+      .playstore-banner { flex-direction: column; padding: 14px; gap: 10px; }
+      .playstore-banner .play-btn { width: 100%; justify-content: center; }
+      .final-box h2 { font-size: 1.5rem; }
+      .final-box { padding: 40px 24px; }
+    }
+    @media (max-width: 480px) {
+      .gallery {
+        display: flex;
+        overflow-x: auto;
+        height: 200px;
+        gap: 8px;
+        scroll-snap-type: x mandatory;
+        border-radius: 12px;
+      }
+      .gallery-item { flex: 0 0 80%; scroll-snap-align: start; border-radius: 12px; }
+      .hero-left h1 { font-size: 1.8rem; }
+      .header .logo { font-size: 1.1rem; }
+      .search-bar { padding: 6px; }
+      .urgency-banner { font-size: 0.7rem; padding: 8px 12px; }
+      .hero-form { padding: 16px; }
+      .phone-mockup { width: 180px; height: 360px; padding: 10px; border-radius: 28px; }
+      .phone-mockup .notch { width: 70px; height: 18px; }
+      .trust-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== GOOGLE TAG MANAGER (noscript) ===== -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MJ57SZVP"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- ===== FIN GOOGLE TAG MANAGER (noscript) ===== -->
+
+  <div id="fireworks-canvas"></div>
+
+  <div class="content-wrapper">
+
+    <!-- ===== BANNER URGENCIA ===== -->
+    <div class="urgency-banner" data-i18n="urgency_banner">
+      ⚡ BOOK IN 30 SECONDS · We call you back in under 5 minutes ⚡
+    </div>
+
+    <!-- ===== PLAYSTORE BANNER ===== -->
+    <div class="playstore-banner">
+      <div class="play-icon">
+        <svg viewBox="0 0 512 512" fill="none">
+          <path d="M54.5 45.4C52 48.2 50.4 52.8 50.4 58.7V453.3C50.4 459.2 52 463.8 54.5 466.6L55.7 467.6L270.8 259.2V252.8L55.7 44.4L54.5 45.4Z" fill="#34a853"/>
+          <path d="M342.3 328.7L270.8 259.2V252.8L342.3 183.3L343.8 184.1L425.2 230.4C448.4 243.6 448.4 265.2 425.2 278.4L343.8 327.9L342.3 328.7Z" fill="#fbbc04"/>
+          <path d="M343.8 327.9L270.8 259.2L54.5 466.6C63.2 474.9 77.2 475.6 94.6 465.7L343.8 327.9Z" fill="#ea4335"/>
+          <path d="M343.8 184.1L94.6 46.3C77.2 36.4 63.2 37.1 54.5 45.4L270.8 252.8L343.8 184.1Z" fill="#4285f4"/>
+        </svg>
+        <div class="play-text"><span>Google</span> Play</div>
+      </div>
+      <a href="https://play.google.com/store/apps/details?id=com.RentLimousine.myapp" class="play-btn" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24"><path d="M5 20.5v-17l14 8.5-14 8.5z" fill="#fff"/></svg>
+        <span data-i18n="download_app">Download App</span>
+      </a>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header container">
+      <div class="logo">
+        <svg viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="16" fill="#FF385C"/>
+          <path d="M10 9C10 7.89543 10.8954 7 12 7H20C21.1046 7 22 7.89543 22 9V23C22 24.1046 21.1046 25 20 25H12C10.8954 25 10 24.1046 10 23V9Z" fill="white"/>
+          <path d="M14 11H18V13H14V11Z" fill="#FF385C"/>
+          <path d="M14 15H18V17H14V15Z" fill="#FF385C"/>
+          <path d="M14 19H16V21H14V19Z" fill="#FF385C"/>
+        </svg>
+        Rent <span>Limousine</span>
+      </div>
+      <div class="nav">
+        <a href="#" data-i18n="nav_home">Home</a>
+        <a href="#tours" data-i18n="nav_tours">Tours</a>
+        <a href="#reservar" data-i18n="nav_book">Book</a>
+        <a href="#contacto" data-i18n="nav_contact">Contact</a>
+
+        <div class="lang-selector" onclick="toggleLangDropdown(event)">
+          <span class="flag" id="currentFlag">🇺🇸</span>
+          <span class="arrow">▾</span>
+          <div class="lang-dropdown" id="langDropdown">
+            <button onclick="setLanguage('en')"><span class="flag">🇺🇸</span> English (US)</button>
+            <button onclick="setLanguage('es')"><span class="flag">🇪🇸</span> Español (ES)</button>
+            <button onclick="setLanguage('fr')"><span class="flag">🇫🇷</span> Français</button>
+          </div>
+        </div>
+
+        <div class="profile-btn">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#222" stroke-width="1.5">
+            <circle cx="16" cy="12" r="5" stroke="currentColor" fill="none"/>
+            <path d="M4 28c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" fill="none"/>
+          </svg>
+          <div class="hamburger">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero container" id="reservar">
+      <div class="hero-left">
+        <h1 id="animatedTitle">
+          <span class="highlight">Book</span> your White Hummer in <span class="highlight">30 seconds</span>
+        </h1>
+
+        <p class="sub" data-i18n="hero_sub">
+          Fill in the form and we'll confirm availability by phone in under 5 minutes. <strong>No paperwork, no hassle.</strong>
+        </p>
+
+        <div class="duration-selector" id="durationSelector">
+          <button class="dur-btn active" data-duration="2h" data-price="1200">
+            2h <span class="price-tag">(€1.200)</span>
+          </button>
+          <button class="dur-btn" data-duration="3h" data-price="1500">
+            3h <span class="price-tag">(€1.500)</span>
+          </button>
+        </div>
+
+        <div class="hero-form">
+          <form id="heroForm" onsubmit="return submitHeroForm(event)">
+            <div class="form-grid">
+              <div>
+                <label data-i18n="form_name">Full name</label>
+                <input type="text" id="heroName" placeholder="Your name" data-i18n-placeholder="form_name_placeholder" required />
+              </div>
+              <div>
+                <label data-i18n="form_email">Email</label>
+                <input type="email" id="heroEmail" placeholder="you@email.com" data-i18n-placeholder="form_email_placeholder" required />
+              </div>
+              <div>
+                <label data-i18n="form_phone">Phone</label>
+                <input type="tel" id="heroPhone" placeholder="+34 600 00 00 00" required />
+              </div>
+              <div>
+                <label data-i18n="form_city">City</label>
+                <input type="text" id="heroCity" placeholder="e.g. Madrid, Paris" data-i18n-placeholder="form_city_placeholder" required />
+              </div>
+              <div class="full-width">
+                <label data-i18n="form_street">Street and exact pickup point</label>
+                <input type="text" id="heroStreet" placeholder="E.g. 45 Main Street, hotel main entrance" data-i18n-placeholder="form_street_placeholder" required />
+                <p class="field-help" data-i18n="form_street_help">📍 We pick you up exactly where you indicate: portal, hotel, restaurant or event.</p>
+              </div>
+              <div>
+                <label data-i18n="form_date">Tour date</label>
+                <input type="date" id="heroDate" required />
+              </div>
+              <div>
+                <label data-i18n="form_passengers">Passengers (max 10)</label>
+                <input type="number" id="heroPassengers" min="1" max="10" value="2" required />
+              </div>
+              <div class="full-width">
+                <label data-i18n="form_special">Special requests</label>
+                <textarea id="heroSpecial" placeholder="Routes, decoration, music, special occasion..." data-i18n-placeholder="form_special_placeholder"></textarea>
+              </div>
+              <button type="submit" class="btn-submit" data-i18n="form_submit">📞 I WANT THEM TO CALL ME NOW</button>
+              <p class="form-micro" data-i18n="form_micro">✅ Response in 5 min · ✅ No commitment · ✅ Free cancellation</p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="phone-mockup">
+          <div class="notch"></div>
+          <div class="phone-screen">
+            <div class="slide-container" id="phoneSlides">
+              <div class="slide active"><img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="White Hummer 1" loading="eager" fetchpriority="high" decoding="async" /></div>
+              <div class="slide"><img src="https://i.ibb.co/v4KsHm0g/1781974770829.png" alt="White Hummer Interior" loading="eager" fetchpriority="high" decoding="async" /></div>
+              <div class="slide"><img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="White Hummer 2" loading="eager" fetchpriority="high" decoding="async" /></div>
+              <div class="slide"><img src="https://i.ibb.co/v4KsHm0g/1781974770829.png" alt="White Hummer Detail" loading="eager" fetchpriority="high" decoding="async" /></div>
+            </div>
+            <div class="app-logo-overlay">Rent<span>Limousine</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CÓMO FUNCIONA ===== -->
+    <section class="how-it-works">
+      <div class="hiw-banner">
+        <span class="hiw-tag" data-i18n="hiw_tag">THIS EASY</span>
+        <h2 data-i18n="hiw_title">Book your Hummer in <span>3 steps</span></h2>
+        <p data-i18n="hiw_sub">No endless calls, no paperwork, no waiting. All in under 5 minutes.</p>
+      </div>
+      <div class="hiw-grid">
+        <div class="hiw-step">
+          <div class="hiw-number">1</div>
+          <div class="hiw-icon">📝</div>
+          <h3 data-i18n="hiw_step1_title">Fill in the form</h3>
+          <p data-i18n="hiw_step1_desc">Name, phone, date, street and pickup point. Just 30 seconds.</p>
+        </div>
+        <div class="hiw-step">
+          <div class="hiw-number">2</div>
+          <div class="hiw-icon">📞</div>
+          <h3 data-i18n="hiw_step2_title">We call you in 5 min</h3>
+          <p data-i18n="hiw_step2_desc">We confirm availability and finalize details with you by phone.</p>
+        </div>
+        <div class="hiw-step">
+          <div class="hiw-number">3</div>
+          <div class="hiw-icon">🚖</div>
+          <h3 data-i18n="hiw_step3_title">We pick you up at your point</h3>
+          <p data-i18n="hiw_step3_desc">The chauffeur arrives on time at the exact street you tell us. You just enjoy.</p>
+        </div>
+      </div>
+      <div class="hiw-cta">
+        <a href="#heroForm" class="hiw-btn" data-i18n="hiw_btn">📞 Book now and get a callback</a>
+      </div>
+    </section>
+
+    <!-- ===== PICKUP ===== -->
+    <section class="pickup-banner">
+      <div class="pickup-content">
+        <div class="pickup-text">
+          <span class="pickup-tag" data-i18n="pickup_tag">📍 DOOR-TO-DOOR SERVICE</span>
+          <h2 data-i18n="pickup_title">We pick you up <span>wherever you say</span></h2>
+          <p data-i18n="pickup_desc">Tell us the <strong>street and exact point</strong> (portal, hotel, restaurant, event...) and our chauffeur will be there <strong>15 minutes before</strong> the agreed time.</p>
+          <ul class="pickup-list">
+            <li data-i18n="pickup_li1">✅ Pickup at your home, hotel or restaurant</li>
+            <li data-i18n="pickup_li2">✅ The chauffeur calls you on arrival to let you know</li>
+            <li data-i18n="pickup_li3">✅ No waiting, no surprises, no extra costs</li>
+          </ul>
+          <a href="#heroForm" class="pickup-btn" data-i18n="pickup_btn">📞 Book my pickup</a>
+        </div>
+        <div class="pickup-image">
+          <img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="Pickup at your point" loading="eager" fetchpriority="high" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GARANTÍAS ===== -->
+    <section class="trust-banner">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">⚡</div>
+          <h4 data-i18n="trust1_title">Response in 5 minutes</h4>
+          <p data-i18n="trust1_desc">We call you as soon as we receive your request. No waiting.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">🎯</div>
+          <h4 data-i18n="trust2_title">Direct confirmation</h4>
+          <p data-i18n="trust2_desc">We finalize all details with you by phone right away.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">❌</div>
+          <h4 data-i18n="trust3_title">Free cancellation</h4>
+          <p data-i18n="trust3_desc">No penalty up to 48 hours before the service.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">🔒</div>
+          <h4 data-i18n="trust4_title">100% secure data</h4>
+          <p data-i18n="trust4_desc">Your information is only used to confirm your booking.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SEARCH BAR ===== -->
+    <div class="container">
+      <div class="search-bar-wrapper">
+        <div class="search-bar">
+          <div class="search-group">
+            <label data-i18n="search_city">City</label>
+            <input type="text" placeholder="Where to?" id="quickCity" value="Alicante" data-i18n-placeholder="search_city_placeholder" />
+          </div>
+          <div class="search-group">
+            <label data-i18n="search_date">Date</label>
+            <input type="date" id="quickDate" />
+          </div>
+          <div class="search-group">
+            <label data-i18n="search_guests">Guests</label>
+            <select id="quickGuests">
+              <option value="1">1</option><option value="2" selected>2</option>
+              <option value="3">3</option><option value="4">4</option>
+              <option value="5">5</option><option value="6">6</option>
+              <option value="7">7</option><option value="8">8</option>
+              <option value="9">9</option><option value="10">10</option>
+            </select>
+          </div>
+          <div class="search-group">
+            <label data-i18n="search_duration">Duration</label>
+            <select id="quickDuration">
+              <option value="2h">2h (€1200)</option>
+              <option value="3h">3h (€1500)</option>
+            </select>
+          </div>
+          <button class="search-btn" onclick="quickReserve()">
+            <svg viewBox="0 0 16 16"><path d="M6.5 1C3.467 1 1 3.467 1 6.5S3.467 12 6.5 12c1.383 0 2.645-.538 3.585-1.415l4.165 4.165a.75.75 0 001.06-1.06l-4.165-4.165A5.464 5.464 0 0012 6.5C12 3.467 9.533 1 6.5 1zM2.5 6.5A4 4 0 116.5 10.5 4 4 0 012.5 6.5z"/></svg>
+            <span data-i18n="search_btn">Search</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ===== GALLERY ===== -->
+      <div class="gallery">
+        <div class="gallery-item gallery-main"><img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="Hummer H2 White" loading="eager" fetchpriority="high" decoding="async" /><span class="badge" data-i18n="gallery_badge">⭐ Exclusive</span></div>
+        <div class="gallery-item"><img src="https://i.ibb.co/v4KsHm0g/1781974770829.png" alt="Luxury Interior" loading="eager" fetchpriority="high" decoding="async" /></div>
+        <div class="gallery-item"><img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="Driving Detail" loading="eager" fetchpriority="high" decoding="async" /></div>
+        <div class="gallery-item"><img src="https://i.ibb.co/v4KsHm0g/1781974770829.png" alt="Minibar and Cava" loading="eager" fetchpriority="high" decoding="async" /></div>
+        <div class="gallery-item"><img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="Impact Arrival" loading="eager" fetchpriority="high" decoding="async" /></div>
+      </div>
+
+      <!-- ===== SPLIT ===== -->
+      <div class="split-layout">
+        <div>
+          <div class="feature">
+            <div class="feature-icon">✨</div>
+            <div>
+              <h3 data-i18n="feature1_title">Zero Paperwork, No Bureaucracy</h3>
+              <p data-i18n="feature1_desc">Forget endless contracts, abusive deposits or slow procedures. Your reservation is confirmed instantly 100% digitally.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">📍</div>
+            <div>
+              <h3 data-i18n="feature2_title">Direct Pickup at Your Address</h3>
+              <p data-i18n="feature2_desc">You decide the exact point. Our V.I.P. chauffeur will be waiting promptly at your home, hotel or restaurant.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🍾</div>
+            <div>
+              <h3 data-i18n="feature3_title">Open Bar & Cinematic Finishes</h3>
+              <p data-i18n="feature3_desc">Equipped with a full minibar, surround sound system and an LED lighting system designed to envelop you in an exclusive atmosphere.</p>
+            </div>
+          </div>
+
+          <div class="amenities">
+            <h3 data-i18n="amenities_title">What this trip offers</h3>
+            <div class="amenities-grid">
+              <div class="amenity" data-i18n="amenity1">🛞 Original Hummer H2 body and interior</div>
+              <div class="amenity" data-i18n="amenity2">🥂 Crystal glasses with Brut Premium cava</div>
+              <div class="amenity" data-i18n="amenity3">🎵 Bluetooth surround sound</div>
+              <div class="amenity" data-i18n="amenity4">❄️ Independent active climate control</div>
+              <div class="amenity" data-i18n="amenity5">🕶️ Ultra-tinted privacy windows</div>
+              <div class="amenity" data-i18n="amenity6">🤵 Professional chauffeur in formal attire</div>
+              <div class="amenity" data-i18n="amenity7">⚡ Fast smartphone chargers</div>
+              <div class="amenity" data-i18n="amenity8">💐 Adjustable ambient LED lighting</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="widget">
+            <div class="price">From 1200€ <span data-i18n="widget_per">/ two hours</span></div>
+            <div class="rating"><span class="star">★</span> <span data-i18n="widget_rating">4.98 · 500+ trips</span></div>
+            <button class="btn-reserve" onclick="document.getElementById('heroForm').scrollIntoView({behavior:'smooth'})" data-i18n="widget_btn">Book Immediate Rental</button>
+            <p class="note" data-i18n="widget_note">No charges are made until availability is confirmed</p>
+            <div class="badge-sumup">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12c0 6.075-4.925 11-11 11S1 18.075 1 12 5.925 1 12 1s11 4.925 11 11zm-2 0a9 9 0 1 0-18 0 9 9 0 0 0 18 0zm-10.5 4l6.5-6.5-1.5-1.5-5 5-2-2-1.5 1.5 3.5 3.5z"/></svg>
+              <span data-i18n="badge_sumup">Secure Payment Guaranteed with SumUp®</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SHOWCASE ===== -->
+    <section class="showcase" id="tours">
+      <div class="container">
+        <h2 data-i18n="showcase_title">Designed for Great Moments</h2>
+        <p class="sub" data-i18n="showcase_sub">We eliminate the complications of traditional luxury vehicle rentals to offer you a seamless experience from start to finish.</p>
+        <div class="showcase-grid">
+          <div class="showcase-card">
+            <img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="Punctuality" loading="eager" fetchpriority="high" decoding="async" />
+            <div class="body">
+              <h4 data-i18n="showcase1_title">White Glove Punctuality</h4>
+              <p data-i18n="showcase1_desc">The vehicle arrives immaculate 15 minutes before the agreed time to ensure a perfect and stress-free start.</p>
+            </div>
+          </div>
+          <div class="showcase-card">
+            <img src="https://i.ibb.co/v4KsHm0g/1781974770829.png" alt="Privacy" loading="eager" fetchpriority="high" decoding="async" />
+            <div class="body">
+              <h4 data-i18n="showcase2_title">Absolute Privacy and Intimacy</h4>
+              <p data-i18n="showcase2_desc">Tinted windows and cabin separation so your group can enjoy the party or private conversations with total peace of mind inside.</p>
+            </div>
+          </div>
+          <div class="showcase-card">
+            <img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="No Surprises" loading="eager" fetchpriority="high" decoding="async" />
+            <div class="body">
+              <h4 data-i18n="showcase3_title">Fixed Price No Surprises</h4>
+              <p data-i18n="showcase3_desc">Mileage, chauffeur, fuel and drinks included from the first moment. No hidden costs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DESTINATIONS ===== -->
+    <section class="destinations container" id="destinos">
+      <h2 data-i18n="dest_title">Ideas for your personalized route</h2>
+      <p class="sub" data-i18n="dest_sub">You set the final destination, but here are the most requested plans:</p>
+      <div class="destinations-grid">
+        <div class="dest-card">
+          <img src="https://i.ibb.co/v4KsHm0g/1781974770829.png" alt="Gala Night" loading="eager" fetchpriority="high" decoding="async" />
+          <h4 data-i18n="dest1_title">🌆 City Gala Night</h4>
+          <p data-i18n="dest1_desc">Door-to-door pickup, tour through the main avenues and triumphant arrival at the restaurant.</p>
+        </div>
+        <div class="dest-card">
+          <img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="Beach Club" loading="eager" fetchpriority="high" decoding="async" />
+          <h4 data-i18n="dest2_title">🏖️ Beach Club Sunset</h4>
+          <p data-i18n="dest2_desc">Classy transfer directly to the best venues and terraces on the coast at sunset.</p>
+        </div>
+        <div class="dest-card">
+          <img src="https://i.ibb.co/v4KsHm0g/1781974770829.png" alt="Weddings" loading="eager" fetchpriority="high" decoding="async" />
+          <h4 data-i18n="dest3_title">👰 Weddings and VIP Events</h4>
+          <p data-i18n="dest3_desc">Subtle decoration, transfer of the couple and photo session included with the vehicle.</p>
+        </div>
+        <div class="dest-card">
+          <img src="https://i.ibb.co/sdvSLryz/1781904109413.png" alt="Birthdays" loading="eager" fetchpriority="high" decoding="async" />
+          <h4 data-i18n="dest4_title">🎂 Anniversaries & Birthdays</h4>
+          <p data-i18n="dest4_desc">Total surprise at their doorstep. Personalized music and toast with open bar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RULES ===== -->
+    <section class="rules">
+      <div class="container">
+        <h2 data-i18n="rules_title">Things you should know</h2>
+        <div class="rules-grid">
+          <div class="rules-col">
+            <h4 data-i18n="rules1_title">📋 Journey Rules</h4>
+            <ul>
+              <li data-i18n="rules1_1">🧳 Maximum 10 passengers by road safety law.</li>
+              <li data-i18n="rules1_2">🍾 Minibar drinks included.</li>
+              <li data-i18n="rules1_3">🚭 100% smoke-free space inside the cabin.</li>
+            </ul>
+          </div>
+          <div class="rules-col">
+            <h4 data-i18n="rules2_title">🛡️ Safety and Health</h4>
+            <ul>
+              <li data-i18n="rules2_1">🧼 Deep cleaning with certified total disinfection.</li>
+              <li data-i18n="rules2_2">🛞 Premium compulsory civil liability insurance.</li>
+              <li data-i18n="rules2_3">👨‍✈️ Drivers with official VTC license.</li>
+            </ul>
+          </div>
+          <div class="rules-col">
+            <h4 data-i18n="rules3_title">💳 Transparency Policy</h4>
+            <ul>
+              <li data-i18n="rules3_1">🔒 End-to-end encrypted transactions with SumUp®.</li>
+              <li data-i18n="rules3_2">❌ Free cancellation with 48 hours notice.</li>
+              <li data-i18n="rules3_3">🧾 Clear digital invoice automatically issued.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="reviews container">
+      <h2 data-i18n="reviews_title">★ 4.98 · Experiences from Our Clients</h2>
+      <div class="reviews-grid">
+        <div class="review-box">
+          <div class="review-profile">
+            <div class="review-avatar">M</div>
+            <div class="review-info">
+              <h5 data-i18n="review1_name">María Delgado</h5>
+              <p data-i18n="review1_info">2 weeks ago · Rental in Alicante</p>
+            </div>
+          </div>
+          <p class="review-text" data-i18n="review1_text">"Incredible comfort. I was worried about the paperwork typical of car rentals, but here it was book and done. The chauffeur picked us up directly at the restaurant door. We will definitely repeat."</p>
+        </div>
+        <div class="review-box">
+          <div class="review-profile">
+            <div class="review-avatar">C</div>
+            <div class="review-info">
+              <h5 data-i18n="review2_name">Carlos Mendoza</h5>
+              <p data-i18n="review2_info">1 month ago · Rental in Barcelona</p>
+            </div>
+          </div>
+          <p class="review-text" data-i18n="review2_text">"The white Hummer is impeccable, just as seen in the photos. Paying with SumUp with one click gives you total peace of mind. A perfect service without any wasted time."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section class="final-cta">
+      <div class="final-box">
+        <span class="final-tag" data-i18n="final_tag">⏳ LIMITED SPOTS</span>
+        <h2 data-i18n="final_title">Book your <span>White Hummer</span> now</h2>
+        <p data-i18n="final_desc">Fill in the form and we'll call you in <strong>under 5 minutes</strong> to confirm your booking.</p>
+        <a href="#heroForm" class="final-btn" data-i18n="final_btn">📞 I WANT THEM TO CALL ME NOW</a>
+        <p class="final-micro" data-i18n="final_micro">✅ Response in 5 min · ✅ No commitment · ✅ Free cancellation</p>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contacto">
+      <div class="footer-inner">
+        <div>
+          <h4 data-i18n="footer_support">Support</h4>
+          <a href="mailto:valenciaga@gmx.es">valenciaga@gmx.es</a>
+          <a href="https://t.me/Alejandrofollowers">@Alejandrofollowers</a>
+          <a href="#">+34 690 221 980</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_copyright">© 2026 Rent Limousine. All rights reserved.</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // ===== CONFIGURACIÓN TELEGRAM (BOT: @RentLimobot) =====
+    const BOT_TOKEN = '9250105337:AAGZTDItjBnBIkoWwwtYIcXhKpi4p91vm6Y';
+    const CHAT_ID = '9065069722';
+
+    // ===== PRECARGA INSTANTÁNEA DE IMÁGENES =====
+    (function preloadImages() {
+      const urls = [
+        'https://i.ibb.co/sdvSLryz/1781904109413.png',
+        'https://i.ibb.co/v4KsHm0g/1781974770829.png'
+      ];
+      urls.forEach(url => {
+        const img = new Image();
+        img.fetchPriority = 'high';
+        img.decoding = 'async';
+        img.src = url;
+      });
+    })();
+
+    // ===== FORZAR INGLÉS AL ARRANCAR =====
+    let currentLang = 'en';
+    document.documentElement.lang = 'en';
+
+    // ===== TÍTULO ANIMADO =====
+    const titlePhrases = {
+      en: [
+        { text: 'Book your <span class="highlight">White Hummer</span> in 30 seconds' },
+        { text: 'We call you back in <span class="highlight">under 5 minutes</span>' },
+        { text: 'No paperwork. <span class="highlight">No hassle</span>.' }
+      ],
+      es: [
+        { text: 'Reserva tu <span class="highlight">Hummer Blanca</span> en 30 segundos' },
+        { text: 'Te llamamos en <span class="highlight">menos de 5 minutos</span>' },
+        { text: 'Sin papeleo. <span class="highlight">Sin complicaciones</span>.' }
+      ],
+      fr: [
+        { text: 'Réservez votre <span class="highlight">Hummer Blanche</span> en 30 secondes' },
+        { text: 'Nous vous rappelons en <span class="highlight">moins de 5 minutes</span>' },
+        { text: 'Sans paperasse. <span class="highlight">Sans complications</span>.' }
+      ]
+    };
+
+    let titleIndex = 0;
+    const titleElement = document.getElementById('animatedTitle');
+
+    function setTitleForLang(lang) {
+      titleIndex = 0;
+      titleElement.innerHTML = titlePhrases[lang][0].text;
+    }
+
+    function changeTitle() {
+      const phrases = titlePhrases[currentLang];
+      titleIndex = (titleIndex + 1) % phrases.length;
+      titleElement.style.opacity = '0';
+      setTimeout(() => {
+        titleElement.innerHTML = phrases[titleIndex].text;
+        titleElement.style.opacity = '1';
+      }, 300);
+    }
+    setInterval(changeTitle, 2500);
+
+    // ===== TRADUCCIONES =====
+    const translations = {
+      en: {
+        urgency_banner: "⚡ BOOK IN 30 SECONDS · We call you back in under 5 minutes ⚡",
+        download_app: "Download App",
+        nav_home: "Home",
+        nav_tours: "Tours",
+        nav_book: "Book",
+        nav_contact: "Contact",
+        hero_sub: "Fill in the form and we'll confirm availability by phone in under 5 minutes. No paperwork, no hassle.",
+        form_name: "Full name",
+        form_name_placeholder: "Your name",
+        form_email: "Email",
+        form_email_placeholder: "you@email.com",
+        form_phone: "Phone",
+        form_city: "City",
+        form_city_placeholder: "e.g. Madrid, Paris",
+        form_street: "Street and exact pickup point",
+        form_street_placeholder: "E.g. 45 Main Street, hotel main entrance",
+        form_street_help: "📍 We pick you up exactly where you indicate: portal, hotel, restaurant or event.",
+        form_date: "Tour date",
+        form_passengers: "Passengers (max 10)",
+        form_special: "Special requests",
+        form_special_placeholder: "Routes, decoration, music, special occasion...",
+        form_submit: "📞 I WANT THEM TO CALL ME NOW",
+        form_micro: "✅ Response in 5 min · ✅ No commitment · ✅ Free cancellation",
+        hiw_tag: "THIS EASY",
+        hiw_title: "Book your Hummer in <span>3 steps</span>",
+        hiw_sub: "No endless calls, no paperwork, no waiting. All in under 5 minutes.",
+        hiw_step1_title: "Fill in the form",
+        hiw_step1_desc: "Name, phone, date, street and pickup point. Just 30 seconds.",
+        hiw_step2_title: "We call you in 5 min",
+        hiw_step2_desc: "We confirm availability and finalize details with you by phone.",
+        hiw_step3_title: "We pick you up at your point",
+        hiw_step3_desc: "The chauffeur arrives on time at the exact street you tell us. You just enjoy.",
+        hiw_btn: "📞 Book now and get a callback",
+        pickup_tag: "📍 DOOR-TO-DOOR SERVICE",
+        pickup_title: "We pick you up <span>wherever you say</span>",
+        pickup_desc: "Tell us the <strong>street and exact point</strong> (portal, hotel, restaurant, event...) and our chauffeur will be there <strong>15 minutes before</strong> the agreed time.",
+        pickup_li1: "✅ Pickup at your home, hotel or restaurant",
+        pickup_li2: "✅ The chauffeur calls you on arrival to let you know",
+        pickup_li3: "✅ No waiting, no surprises, no extra costs",
+        pickup_btn: "📞 Book my pickup",
+        trust1_title: "Response in 5 minutes",
+        trust1_desc: "We call you as soon as we receive your request. No waiting.",
+        trust2_title: "Direct confirmation",
+        trust2_desc: "We finalize all details with you by phone right away.",
+        trust3_title: "Free cancellation",
+        trust3_desc: "No penalty up to 48 hours before the service.",
+        trust4_title: "100% secure data",
+        trust4_desc: "Your information is only used to confirm your booking.",
+        search_city: "City",
+        search_city_placeholder: "Where to?",
+        search_date: "Date",
+        search_guests: "Guests",
+        search_duration: "Duration",
+        search_btn: "Search",
+        gallery_badge: "⭐ Exclusive",
+        widget_per: "/ two hours",
+        widget_rating: "4.98 · 500+ trips",
+        widget_btn: "Book Immediate Rental",
+        widget_note: "No charges are made until availability is confirmed",
+        badge_sumup: "Secure Payment Guaranteed with SumUp®",
+        feature1_title: "Zero Paperwork, No Bureaucracy",
+        feature1_desc: "Forget endless contracts, abusive deposits or slow procedures. Your reservation is confirmed instantly 100% digitally.",
+        feature2_title: "Direct Pickup at Your Address",
+        feature2_desc: "You decide the exact point. Our V.I.P. chauffeur will be waiting promptly at your home, hotel or restaurant.",
+        feature3_title: "Open Bar & Cinematic Finishes",
+        feature3_desc: "Equipped with a full minibar, surround sound system and an LED lighting system designed to envelop you in an exclusive atmosphere.",
+        amenities_title: "What this trip offers",
+        amenity1: "🛞 Original Hummer H2 body and interior",
+        amenity2: "🥂 Crystal glasses with Brut Premium cava",
+        amenity3: "🎵 Bluetooth surround sound",
+        amenity4: "❄️ Independent active climate control",
+        amenity5: "🕶️ Ultra-tinted privacy windows",
+        amenity6: "🤵 Professional chauffeur in formal attire",
+        amenity7: "⚡ Fast smartphone chargers",
+        amenity8: "💐 Adjustable ambient LED lighting",
+        showcase_title: "Designed for Great Moments",
+        showcase_sub: "We eliminate the complications of traditional luxury vehicle rentals to offer you a seamless experience from start to finish.",
+        showcase1_title: "White Glove Punctuality",
+        showcase1_desc: "The vehicle arrives immaculate 15 minutes before the agreed time to ensure a perfect and stress-free start.",
+        showcase2_title: "Absolute Privacy and Intimacy",
+        showcase2_desc: "Tinted windows and cabin separation so your group can enjoy the party or private conversations with total peace of mind inside.",
+        showcase3_title: "Fixed Price No Surprises",
+        showcase3_desc: "Mileage, chauffeur, fuel and drinks included from the first moment. No hidden costs.",
+        dest_title: "Ideas for your personalized route",
+        dest_sub: "You set the final destination, but here are the most requested plans:",
+        dest1_title: "🌆 City Gala Night",
+        dest1_desc: "Door-to-door pickup, tour through the main avenues and triumphant arrival at the restaurant.",
+        dest2_title: "🏖️ Beach Club Sunset",
+        dest2_desc: "Classy transfer directly to the best venues and terraces on the coast at sunset.",
+        dest3_title: "👰 Weddings and VIP Events",
+        dest3_desc: "Subtle decoration, transfer of the couple and photo session included with the vehicle.",
+        dest4_title: "🎂 Anniversaries & Birthdays",
+        dest4_desc: "Total surprise at their doorstep. Personalized music and toast with open bar.",
+        rules_title: "Things you should know",
+        rules1_title: "📋 Journey Rules",
+        rules1_1: "🧳 Maximum 10 passengers by road safety law.",
+        rules1_2: "🍾 Minibar drinks included.",
+        rules1_3: "🚭 100% smoke-free space inside the cabin.",
+        rules2_title: "🛡️ Safety and Health",
+        rules2_1: "🧼 Deep cleaning with certified total disinfection.",
+        rules2_2: "🛞 Premium compulsory civil liability insurance.",
+        rules2_3: "👨‍✈️ Drivers with official VTC license.",
+        rules3_title: "💳 Transparency Policy",
+        rules3_1: "🔒 End-to-end encrypted transactions with SumUp®.",
+        rules3_2: "❌ Free cancellation with 48 hours notice.",
+        rules3_3: "🧾 Clear digital invoice automatically issued.",
+        reviews_title: "★ 4.98 · Experiences from Our Clients",
+        review1_name: "María Delgado",
+        review1_info: "2 weeks ago · Rental in Alicante",
+        review1_text: '"Incredible comfort. I was worried about the paperwork typical of car rentals, but here it was book and done. The chauffeur picked us up directly at the restaurant door. We will definitely repeat."',
+        review2_name: "Carlos Mendoza",
+        review2_info: "1 month ago · Rental in Barcelona",
+        review2_text: '"The white Hummer is impeccable, just as seen in the photos. Paying with SumUp with one click gives you total peace of mind. A perfect service without any wasted time."',
+        final_tag: "⏳ LIMITED SPOTS",
+        final_title: "Book your <span>White Hummer</span> now",
+        final_desc: "Fill in the form and we'll call you in <strong>under 5 minutes</strong> to confirm your booking.",
+        final_btn: "📞 I WANT THEM TO CALL ME NOW",
+        final_micro: "✅ Response in 5 min · ✅ No commitment · ✅ Free cancellation",
+        footer_support: "Support",
+        footer_copyright: "© 2026 Rent Limousine. All rights reserved."
+      },
+      es: {
+        urgency_banner: "⚡ RESERVA EN 30 SEGUNDOS · Te llamamos en menos de 5 minutos ⚡",
+        download_app: "Descargar App",
+        nav_home: "Inicio",
+        nav_tours: "Tours",
+        nav_book: "Reservar",
+        nav_contact: "Contacto",
+        hero_sub: "Rellena el formulario y te confirmamos disponibilidad por teléfono en menos de 5 minutos. Sin papeleo, sin complicaciones.",
+        form_name: "Nombre completo",
+        form_name_placeholder: "Tu nombre",
+        form_email: "Email",
+        form_email_placeholder: "tu@email.com",
+        form_phone: "Teléfono",
+        form_city: "Ciudad",
+        form_city_placeholder: "Ej: Madrid, París",
+        form_street: "Calle y punto de recogida exacto",
+        form_street_placeholder: "Ej: Calle Mayor 45, entrada principal del hotel",
+        form_street_help: "📍 Te recogemos exactamente donde nos indiques: portal, hotel, restaurante o evento.",
+        form_date: "Fecha del tour",
+        form_passengers: "Pasajeros (máx 10)",
+        form_special: "Peticiones especiales",
+        form_special_placeholder: "Rutas, decoración, música, ocasión especial...",
+        form_submit: "📞 QUIERO QUE ME LLAMEN AHORA",
+        form_micro: "✅ Respuesta en 5 min · ✅ Sin compromiso · ✅ Cancelación gratis",
+        hiw_tag: "ASÍ DE FÁCIL",
+        hiw_title: "Reserva tu Hummer en <span>3 pasos</span>",
+        hiw_sub: "Sin llamadas eternas, sin papeleo, sin esperas. Todo en menos de 5 minutos.",
+        hiw_step1_title: "Rellena el formulario",
+        hiw_step1_desc: "Nombre, teléfono, fecha, calle y punto de recogida. Solo 30 segundos.",
+        hiw_step2_title: "Te llamamos en 5 min",
+        hiw_step2_desc: "Confirmamos disponibilidad y cerramos los detalles por teléfono contigo.",
+        hiw_step3_title: "Te recogemos en tu punto",
+        hiw_step3_desc: "El chófer llega puntual a la calle exacta que nos indiques. Tú solo disfruta.",
+        hiw_btn: "📞 Reservar ahora y que me llamen",
+        pickup_tag: "📍 SERVICIO PUERTA A PUERTA",
+        pickup_title: "Te recogemos <span>donde tú digas</span>",
+        pickup_desc: "Dinos la <strong>calle y el punto exacto</strong> (portal, hotel, restaurante, evento...) y nuestro chófer estará allí <strong>15 minutos antes</strong> de la hora acordada.",
+        pickup_li1: "✅ Recogida en tu domicilio, hotel o restaurante",
+        pickup_li2: "✅ El chófer te llama al llegar para avisarte",
+        pickup_li3: "✅ Sin esperas, sin sorpresas, sin costes extra",
+        pickup_btn: "📞 Reservar mi recogida",
+        trust1_title: "Respuesta en 5 minutos",
+        trust1_desc: "Te llamamos nada más recibir tu solicitud. Sin esperas.",
+        trust2_title: "Confirmación directa",
+        trust2_desc: "Cerramos todos los detalles contigo por teléfono al momento.",
+        trust3_title: "Cancelación gratis",
+        trust3_desc: "Sin penalización hasta 48 horas antes del servicio.",
+        trust4_title: "Datos 100% seguros",
+        trust4_desc: "Tu información solo se usa para confirmar tu reserva.",
+        search_city: "Ciudad",
+        search_city_placeholder: "¿Dónde?",
+        search_date: "Fecha",
+        search_guests: "Pasajeros",
+        search_duration: "Duración",
+        search_btn: "Buscar",
+        gallery_badge: "⭐ Exclusivo",
+        widget_per: "/ dos horas",
+        widget_rating: "4.98 · 500+ viajes",
+        widget_btn: "Reservar Alquiler Inmediato",
+        widget_note: "No se realizan cargos hasta confirmar disponibilidad",
+        badge_sumup: "Pago Seguro Garantizado con SumUp®",
+        feature1_title: "Cero Papeleos, Sin Burocracia",
+        feature1_desc: "Olvídate de contratos interminables, fianzas abusivas o trámites lentos. Tu reserva queda confirmada al instante de forma 100% digital.",
+        feature2_title: "Recogida Directa en tu Dirección",
+        feature2_desc: "Tú decides el punto exacto. Nuestro chófer V.I.P. estará esperando puntualmente en la puerta de tu casa, hotel o restaurante.",
+        feature3_title: "Barra Libre & Acabados Cinematográficos",
+        feature3_desc: "Equipada con minibar completo, sistema de sonido envolvente y un juego de luces LED diseñado para envolverte en una atmósfera exclusiva.",
+        amenities_title: "Lo que ofrece este viaje",
+        amenity1: "🛞 Carrocería e interior Hummer H2 original",
+        amenity2: "🥂 Copas de cristal con cava Brut Premium",
+        amenity3: "🎵 Sonido envolvente Bluetooth",
+        amenity4: "❄️ Climatización independiente activa",
+        amenity5: "🕶️ Cristales de privacidad ultra-tintados",
+        amenity6: "🤵 Chófer profesional con traje de etiqueta",
+        amenity7: "⚡ Cargadores rápidos para smartphones",
+        amenity8: "💐 Iluminación LED ambiental ajustable",
+        showcase_title: "Diseñado para Grandes Momentos",
+        showcase_sub: "Eliminamos las complicaciones del alquiler de vehículos de lujo tradicionales para ofrecerte una experiencia fluida de principio a fin.",
+        showcase1_title: "Puntualidad de Guante Blanco",
+        showcase1_desc: "El vehículo llega impecable 15 minutos antes de la hora acordada para asegurar un inicio perfecto y sin estrés.",
+        showcase2_title: "Privacidad e Intimidad Absoluta",
+        showcase2_desc: "Cristales tintados y separación de cabina para que tu grupo disfrute con total tranquilidad en el interior.",
+        showcase3_title: "Precio Cerrado Sin Sorpresas",
+        showcase3_desc: "Kilometraje, chófer, combustible y bebidas incluidos desde el primer momento. Sin costes ocultos.",
+        dest_title: "Ideas para tu ruta personalizada",
+        dest_sub: "Tú marcas el destino final, pero aquí tienes los planes más solicitados:",
+        dest1_title: "🌆 Noche de Gala Ciudad",
+        dest1_desc: "Recogida puerta a puerta, tour por las avenidas principales y entrada triunfal en el restaurante.",
+        dest2_title: "🏖️ Beach Club Sunset",
+        dest2_desc: "Traslado con clase directamente hasta los mejores locales y terrazas de la costa al atardecer.",
+        dest3_title: "👰 Enlaces y Bodas VIP",
+        dest3_desc: "Decoración sutil, traslado de novios y sesión fotográfica incluida con el vehículo.",
+        dest4_title: "🎂 Aniversarios & Cumpleaños",
+        dest4_desc: "Sorpresa total en la puerta de su casa. Música personalizada y brindis con barra libre.",
+        rules_title: "Cosas que debes saber",
+        rules1_title: "📋 Normas del trayecto",
+        rules1_1: "🧳 Máximo 10 pasajeros por ley de seguridad vial.",
+        rules1_2: "🍾 Bebidas del minibar incluidas.",
+        rules1_3: "🚭 Espacio 100% libre de humos en el interior.",
+        rules2_title: "🛡️ Seguridad y Salud",
+        rules2_1: "🧼 Limpieza con desinfección total certificada.",
+        rules2_2: "🛞 Seguro de responsabilidad civil premium.",
+        rules2_3: "👨‍✈️ Chóferes con licencia oficial VTC.",
+        rules3_title: "💳 Política de Transparencia",
+        rules3_1: "🔒 Transacciones encriptadas con SumUp®.",
+        rules3_2: "❌ Cancelación sin penalización 48h antes.",
+        rules3_3: "🧾 Factura digital clara automática.",
+        reviews_title: "★ 4.98 · Experiencias de Nuestros Clientes",
+        review1_name: "María Delgado",
+        review1_info: "Hace 2 semanas · Alquiler en Alicante",
+        review1_text: '"Increíble la comodidad. Estaba preocupada por el papeleo típico, pero aquí fue reservar y listo. El chófer nos recogió directamente en la puerta del restaurante. Repetiremos seguro."',
+        review2_name: "Carlos Mendoza",
+        review2_info: "Hace 1 mes · Alquiler en Barcelona",
+        review2_text: '"La Hummer blanca está impecable, tal y como se ve en las fotos. El pago con SumUp con tarjeta en un clic te da total tranquilidad. Servicio de diez."',
+        final_tag: "⏳ PLAZAS LIMITADAS",
+        final_title: "Reserva tu <span>Hummer Blanca</span> ahora",
+        final_desc: "Rellena el formulario y te llamamos en <strong>menos de 5 minutos</strong> para confirmar tu reserva.",
+        final_btn: "📞 QUIERO QUE ME LLAMEN AHORA",
+        final_micro: "✅ Respuesta en 5 min · ✅ Sin compromiso · ✅ Cancelación gratis",
+        footer_support: "Soporte",
+        footer_copyright: "© 2026 Rent Limousine. Todos los derechos reservados."
+      },
+      fr: {
+        urgency_banner: "⚡ RÉSERVEZ EN 30 SECONDES · Nous vous rappelons en moins de 5 minutes ⚡",
+        download_app: "Télécharger l'App",
+        nav_home: "Accueil",
+        nav_tours: "Visites",
+        nav_book: "Réserver",
+        nav_contact: "Contact",
+        hero_sub: "Remplissez le formulaire et nous confirmons la disponibilité par téléphone en moins de 5 minutes. Sans paperasse, sans complications.",
+        form_name: "Nom complet",
+        form_name_placeholder: "Votre nom",
+        form_email: "Email",
+        form_email_placeholder: "vous@email.com",
+        form_phone: "Téléphone",
+        form_city: "Ville",
+        form_city_placeholder: "Ex: Madrid, Paris",
+        form_street: "Rue et point de prise en charge exact",
+        form_street_placeholder: "Ex: 45 rue Principale, entrée principale de l'hôtel",
+        form_street_help: "📍 Nous vous prenons exactement où vous l'indiquez : portail, hôtel, restaurant ou événement.",
+        form_date: "Date du tour",
+        form_passengers: "Passagers (max 10)",
+        form_special: "Demandes spéciales",
+        form_special_placeholder: "Itinéraires, décoration, musique, occasion spéciale...",
+        form_submit: "📞 JE VEUX QU'ON M'APPELLE MAINTENANT",
+        form_micro: "✅ Réponse en 5 min · ✅ Sans engagement · ✅ Annulation gratuite",
+        hiw_tag: "AUSSI SIMPLE",
+        hiw_title: "Réservez votre Hummer en <span>3 étapes</span>",
+        hiw_sub: "Pas d'appels interminables, pas de paperasse, pas d'attente. Tout en moins de 5 minutes.",
+        hiw_step1_title: "Remplissez le formulaire",
+        hiw_step1_desc: "Nom, téléphone, date, rue et point de prise en charge. 30 secondes seulement.",
+        hiw_step2_title: "Nous vous appelons en 5 min",
+        hiw_step2_desc: "Nous confirmons la disponibilité et finalisons les détails avec vous par téléphone.",
+        hiw_step3_title: "Nous vous récupérons à votre point",
+        hiw_step3_desc: "Le chauffeur arrive à l'heure exacte à la rue que vous nous indiquez. Vous profitez.",
+        hiw_btn: "📞 Réserver maintenant et être rappelé",
+        pickup_tag: "📍 SERVICE PORTE-À-PORTE",
+        pickup_title: "Nous vous prenons <span>où vous voulez</span>",
+        pickup_desc: "Dites-nous la <strong>rue et le point exact</strong> (portail, hôtel, restaurant, événement...) et notre chauffeur sera là <strong>15 minutes avant</strong> l'heure convenue.",
+        pickup_li1: "✅ Prise en charge à votre domicile, hôtel ou restaurant",
+        pickup_li2: "✅ Le chauffeur vous appelle à son arrivée",
+        pickup_li3: "✅ Sans attente, sans surprises, sans frais supplémentaires",
+        pickup_btn: "📞 Réserver ma prise en charge",
+        trust1_title: "Réponse en 5 minutes",
+        trust1_desc: "Nous vous appelons dès réception de votre demande. Sans attente.",
+        trust2_title: "Confirmation directe",
+        trust2_desc: "Nous finalisons tous les détails avec vous par téléphone immédiatement.",
+        trust3_title: "Annulation gratuite",
+        trust3_desc: "Sans pénalité jusqu'à 48 heures avant le service.",
+        trust4_title: "Données 100% sécurisées",
+        trust4_desc: "Vos informations servent uniquement à confirmer votre réservation.",
+        search_city: "Ville",
+        search_city_placeholder: "Où aller ?",
+        search_date: "Date",
+        search_guests: "Invités",
+        search_duration: "Durée",
+        search_btn: "Rechercher",
+        gallery_badge: "⭐ Exclusif",
+        widget_per: "/ deux heures",
+        widget_rating: "4.98 · 500+ trajets",
+        widget_btn: "Réserver Location Immédiate",
+        widget_note: "Aucun frais jusqu'à confirmation de disponibilité",
+        badge_sumup: "Paiement Sécurisé Garanti avec SumUp®",
+        feature1_title: "Zéro Paperasse, Sans Bureaucratie",
+        feature1_desc: "Oubliez les contrats interminables, les cautions abusives ou les procédures lentes. Votre réservation est confirmée instantanément et 100% en ligne.",
+        feature2_title: "Prise en Charge à Votre Adresse",
+        feature2_desc: "Vous décidez du point exact. Notre chauffeur V.I.P. vous attendra ponctuellement devant votre domicile, hôtel ou restaurant.",
+        feature3_title: "Open Bar & Finitions Cinématographiques",
+        feature3_desc: "Équipé d'un mini-bar complet, d'un système son surround et d'un éclairage LED conçu pour vous envelopper dans une atmosphère exclusive.",
+        amenities_title: "Ce que ce voyage propose",
+        amenity1: "🛞 Carrosserie et intérieur Hummer H2 d'origine",
+        amenity2: "🥂 Verres en cristal avec cava Brut Premium",
+        amenity3: "🎵 Son surround Bluetooth",
+        amenity4: "❄️ Climatisation active indépendante",
+        amenity5: "🕶️ Vitres de confidentialité ultra-teintées",
+        amenity6: "🤵 Chauffeur professionnel en tenue formelle",
+        amenity7: "⚡ Chargeurs rapides pour smartphones",
+        amenity8: "💐 Éclairage LED d'ambiance réglable",
+        showcase_title: "Conçu pour les Grands Moments",
+        showcase_sub: "Nous éliminons les complications de la location de véhicules de luxe traditionnels pour vous offrir une expérience fluide du début à la fin.",
+        showcase1_title: "Ponctualité Gant Blanc",
+        showcase1_desc: "Le véhicule arrive impeccable 15 minutes avant l'heure convenue pour garantir un départ parfait et sans stress.",
+        showcase2_title: "Confidentialité et Intimité Absolues",
+        showcase2_desc: "Vitres teintées et séparation de cabine pour que votre groupe profite de la fête en toute tranquillité.",
+        showcase3_title: "Prix Fixe Sans Surprises",
+        showcase3_desc: "Kilométrage, chauffeur, carburant et boissons inclus dès le premier instant. Aucun coût caché.",
+        dest_title: "Idées pour votre itinéraire personnalisé",
+        dest_sub: "Vous fixez la destination finale, mais voici les formules les plus demandées :",
+        dest1_title: "🌆 Soirée de Gala en Ville",
+        dest1_desc: "Prise en charge porte-à-porte, tour sur les grandes avenues et arrivée triomphale au restaurant.",
+        dest2_title: "🏖️ Beach Club Sunset",
+        dest2_desc: "Transfert élégant directement vers les meilleurs lieux et terrasses de la côte au coucher du soleil.",
+        dest3_title: "👰 Mariages et Événements VIP",
+        dest3_desc: "Décoration subtile, transfert des mariés et séance photo incluses avec le véhicule.",
+        dest4_title: "🎂 Anniversaires & Fêtes",
+        dest4_desc: "Surprise totale devant leur porte. Musique personnalisée et toast avec open bar.",
+        rules_title: "Choses à savoir",
+        rules1_title: "📋 Règles du trajet",
+        rules1_1: "🧳 Maximum 10 passagers selon la loi de sécurité routière.",
+        rules1_2: "🍾 Boissons du mini-bar incluses.",
+        rules1_3: "🚭 Espace 100% non-fumeur à l'intérieur.",
+        rules2_title: "🛡️ Sécurité et Santé",
+        rules2_1: "🧼 Nettoyage avec désinfection totale certifiée.",
+        rules2_2: "🛞 Assurance responsabilité civile premium obligatoire.",
+        rules2_3: "👨‍✈️ Chauffeurs avec licence VTC officielle.",
+        rules3_title: "💳 Politique de Transparence",
+        rules3_1: "🔒 Transactions chiffrées de bout en bout avec SumUp®.",
+        rules3_2: "❌ Annulation gratuite avec préavis de 48 heures.",
+        rules3_3: "🧾 Facture numérique claire émise automatiquement.",
+        reviews_title: "★ 4.98 · Expériences de Nos Clients",
+        review1_name: "María Delgado",
+        review1_info: "Il y a 2 semaines · Location à Alicante",
+        review1_text: '"Confort incroyable. Je craignais la paperasse typique des locations de voitures, mais ici c\'était réserver et c\'est fait. Le chauffeur nous a pris directement devant le restaurant."',
+        review2_name: "Carlos Mendoza",
+        review2_info: "Il y a 1 mois · Location à Barcelone",
+        review2_text: '"La Hummer blanche est impeccable, exactement comme sur les photos. Payer avec SumUp en un clic vous donne une tranquillité totale. Un service parfait."',
+        final_tag: "⏳ PLACES LIMITÉES",
+        final_title: "Réservez votre <span>Hummer Blanche</span> maintenant",
+        final_desc: "Remplissez le formulaire et nous vous appelons en <strong>moins de 5 minutes</strong> pour confirmer votre réservation.",
+        final_btn: "📞 JE VEUX QU'ON M'APPELLE MAINTENANT",
+        final_micro: "✅ Réponse en 5 min · ✅ Sans engagement · ✅ Annulation gratuite",
+        footer_support: "Support",
+        footer_copyright: "© 2026 Rent Limousine. Tous droits réservés."
+      }
+    };
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const t = translations[lang];
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.innerHTML = t[key];
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (t[key]) el.placeholder = t[key];
+      });
+
+      const flags = { en: '🇺🇸', es: '🇪🇸', fr: '🇫🇷' };
+      document.getElementById('currentFlag').textContent = flags[lang];
+      document.getElementById('langDropdown').classList.remove('open');
+
+      setTitleForLang(lang);
+    }
+
+    function toggleLangDropdown(e) {
+      e.stopPropagation();
+      document.getElementById('langDropdown').classList.toggle('open');
+    }
+
+    document.addEventListener('click', () => {
+      document.getElementById('langDropdown').classList.remove('open');
+    });
+
+    // ===== DURACIÓN =====
+    document.querySelectorAll('.dur-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.dur-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // ===== FORM → TELEGRAM =====
+    async function submitHeroForm(e) {
+      e.preventDefault();
+
+      const data = {
+        name: document.getElementById('heroName').value.trim(),
+        email: document.getElementById('heroEmail').value.trim(),
+        phone: document.getElementById('heroPhone').value.trim(),
+        city: document.getElementById('heroCity').value.trim(),
+        street: document.getElementById('heroStreet').value.trim(),
+        date: document.getElementById('heroDate').value,
+        passengers: document.getElementById('heroPassengers').value,
+        special: document.getElementById('heroSpecial').value.trim(),
+        duration: document.querySelector('.dur-btn.active').dataset.duration,
+        lang: currentLang
+      };
+
+      if (!data.name || !data.phone || !data.city || !data.street || !data.date) {
+        alert('Please fill in all required fields.');
+        return false;
+      }
+
+      const mensaje = `
+🚖 *NEW BOOKING – RENT LIMOUSINE*
+━━━━━━━━━━━━━━━━━━━━
+👤 *Name:* ${data.name}
+📧 *Email:* ${data.email}
+📱 *Phone:* ${data.phone}
+🏙️ *City:* ${data.city}
+📍 *Street / pickup point:* ${data.street}
+📅 *Date:* ${data.date}
+👥 *Passengers:* ${data.passengers}
+⏱️ *Duration:* ${data.duration}
+🌐 *Language:* ${data.lang.toUpperCase()}
+📝 *Requests:* ${data.special || '—'}
+━━━━━━━━━━━━━━━━━━━━
+⏰ ${new Date().toLocaleString('en-GB')}
+      `.trim();
+
+      const url = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+
+      const btn = document.querySelector('.btn-submit');
+      const originalText = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '⏳ Sending...';
+
+      try {
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            chat_id: CHAT_ID,
+            text: mensaje,
+            parse_mode: 'Markdown'
+          })
+        });
+
+        const result = await res.json();
+
+        if (result.ok) {
+          const msgs = {
+            es: '✅ ¡Reserva enviada! Te llamamos en menos de 5 minutos.',
+            en: '✅ Reservation sent! We will call you back in under 5 minutes.',
+            fr: '✅ Réservation envoyée ! Nous vous rappelons en moins de 5 minutes.'
+          };
+          alert(msgs[currentLang] || msgs.en);
+          document.getElementById('heroForm').reset();
+          document.querySelectorAll('.dur-btn').forEach(b => b.classList.remove('active'));
+          document.querySelector('.dur-btn').classList.add('active');
+        } else {
+          console.error('Telegram error:', result);
+          alert('❌ Error sending. Please try again or call us directly.');
+        }
+      } catch (err) {
+        console.error('Fetch error:', err);
+        alert('❌ Connection error. Please check your internet or call us directly.');
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = originalText;
+      }
+
+      return false;
+    }
+
+    function quickReserve() {
+      const city = document.getElementById('quickCity').value;
+      const date = document.getElementById('quickDate').value;
+      const guests = document.getElementById('quickGuests').value;
+      const duration = document.getElementById('quickDuration').value;
+
+      document.getElementById('heroCity').value = city;
+      document.getElementById('heroDate').value = date;
+      document.getElementById('heroPassengers').value = guests;
+
+      document.querySelectorAll('.dur-btn').forEach(b => {
+        if (b.dataset.duration === duration) b.classList.add('active');
+        else b.classList.remove('active');
+      });
+
+      document.getElementById('heroForm').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // ===== SLIDER TELÉFONO (instantáneo) =====
+    const slides = document.querySelectorAll('#phoneSlides .slide');
+    let slideIndex = 0;
+    setInterval(() => {
+      slides[slideIndex].classList.remove('active');
+      slideIndex = (slideIndex + 1) % slides.length;
+      slides[slideIndex].classList.add('active');
+    }, 2000);
+
+    // ===== INICIALIZAR SIEMPRE EN INGLÉS =====
+    window.addEventListener('DOMContentLoaded', () => {
+      setLanguage('en');
+    });
+  </script>
+
+</body>
+</html>
